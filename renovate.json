@@ -7,6 +7,7 @@
       "enabled": true,
       "groupName": "go.mod (indirect dependencies)",
       "groupSlug": "gomod-indirect",
+      "schedule": "before 2am on saturday",
     }
   ]
 }

@@ -8,6 +8,7 @@
       "groupName": "go.mod (indirect dependencies)",
       "groupSlug": "gomod-indirect",
       "schedule": "before 2am on saturday",
+      "updateNotScheduled": false,
     }
   ]
 }

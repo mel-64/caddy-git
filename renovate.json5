@@ -1,6 +1,6 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-	"extends": ["local>melody/renovate-config:default.json5"]
+	"extends": ["local>melody/renovate-config:default.json5"],
   "packageRules": [
     {
       "matchManagers": ["gomod"],

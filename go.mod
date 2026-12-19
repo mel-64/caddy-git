@@ -4,7 +4,7 @@ go 1.27.3
 
 require (
 	github.com/caddyserver/caddy/v2 v2.11.9
-	github.com/go-git/go-git/v5 v5.19.4
+	github.com/go-git/go-git/v5 v5.19.5
 	github.com/google/go-cmp v0.7.0
 	go.uber.org/zap v1.28.0
 	golang.org/x/crypto v0.62.0
